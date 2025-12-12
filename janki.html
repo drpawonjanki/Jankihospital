@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Janki Hospital</title>
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+font-family: 'Poppins', sans-serif;
+background: #f2f7ff;
+color: #333;
+}
+
+/* HEADER */
+header {
+background: linear-gradient(135deg, #007bff, #00b4d8);
+padding: 25px;
+text-align: center;
+color: #fff;
+border-bottom-left-radius: 30px;
+border-bottom-right-radius: 30px;
+}
+
+header h1 {
+font-size: 40px;
+font-weight: 700;
+letter-spacing: 1px;
+}
+
+/* LOGO */
+.logo {
+text-align: center;
+margin-top: 15px;
+}
+
+.logo img {
+width: 110px;
+height: 110px;
+border-radius: 50%;
+object-fit: cover;
+border: 4px solid white;
+box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* NAVBAR */
+nav {
+background: white;
+padding: 15px;
+display: flex;
+justify-content: center;
+gap: 20px;
+box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+position: sticky;
+top: 0;
+z-index: 1000;
+}
+
+nav a {
+text-decoration: none;
+color: #007bff;
+font-weight: 600;
+padding: 8px 14px;
+border-radius: 20px;
+}
+
+nav a:hover {
+background: #007bff;
+color: white;
+}
+
+/* HERO */
+.hero {
+background: url('https://images.unsplash.com/photo-1580281658629-5f16f0c3ae3a') center/cover;
+height: 350px;
+display: flex;
+align-items: center;
+justify-content: center;
+text-align: center;
+color: white;
+font-size: 28px;
+text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+padding: 20px;
+border-radius: 20px;
+margin: 20px;
+animation: fadeIn 2s ease-in-out;
+}
+
+/* SECTIONS */
+.section {
+padding: 40px 20px;
+text-align: center;
+}
+
+.section h2 {
+font-size: 28px;
+color: #007bff;
+margin-bottom: 10px;
+}
+
+/* CARDS */
+.cards {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+margin-top: 20px;
+gap: 20px;
+}
+
+.card {
+width: 260px;
+background: rgba(255,255,255,0.7);
+backdrop-filter: blur(10px);
+padding: 20px;
+border-radius: 15px;
+box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+transition: 0.3s;
+animation: fadeUp 1.2s ease-in-out;
+}
+
+.card:hover {
+transform: translateY(-5px);
+box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+/* BUTTON */
+.btn {
+background: linear-gradient(45deg, #00b4d8, #0077b6);
+padding: 12px 18px;
+border: none;
+color: white;
+border-radius: 30px;
+cursor: pointer;
+font-size: 16px;
+margin-top: 10px;
+}
+
+.btn:hover { opacity: 0.9; }
+
+/* FOOTER */
+footer {
+background: #023e8a;
+color: white;
+text-align: center;
+padding: 15px;
+margin-top: 40px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+0% { opacity: 0; }
+100% { opacity: 1; }
+}
+
+@keyframes fadeUp {
+0% { opacity: 0; transform: translateY(20px);}
+100% { opacity: 1; transform: translateY(0);}
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+header h1 { font-size: 32px; }
+.hero { font-size: 22px; height: 250px; }
+.card { width: 90%; }
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Janki Hospital</h1>
+<p>Advanced Care • Expert Doctors • 24/7 Service</p>
+</header>
+
+<!-- LOGO -->
+<div class="logo">
+<img src="https://cdn-icons-png.flaticon.com/512/1484/1484845.png" alt="Hospital Logo">
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#doctors">Doctors</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+Premium Healthcare for You and Your Family
+</div>
+
+<!-- SERVICES -->
+<div class="section" id="services">
+<h2>Our Services</h2>
+
+<div class="cards">
+<div class="card"><h3>🚑 Emergency Care</h3><p>24×7 emergency with expert trauma response team.</p></div>
+<div class="card"><h3>🩺 OPD Services</h3><p>Specialist doctors available every day.</p></div>
+<div class="card"><h3>🧪 Diagnostics</h3><p>Blood test, X-Ray, ECG, Ultrasound & more.</p></div>
+<div class="card"><h3>🏥 Operation Theatre</h3><p>Fully modern OT with advanced technology.</p></div>
+</div>
+</div>
+
+<!-- DOCTORS -->
+<div class="section" id="doctors">
+<h2>Our Doctors</h2>
+<p>Experienced & trusted medical professionals</p>
+
+<div class="cards">
+<div class="card"><h3>Dr. Pawan Kumar Pandey</h3><p>Consultant Physician</p></div>
+<div class="card"><h3>Dr. Ashmita Mishra</h3><p>MS OBS & Gynae</p></div>
+<div class="card"><h3>Dr. Bipin Kumar</h3><p>MS General & Laparoscopic</p></div>
+<div class="card"><h3>Dr. Vikrant Yadav</h3><p>MS MCH Neuro</p></div>
+<div class="card"><h3>Dr. Abhishek Singh</h3><p>DA (Anaesthesia)</p></div>
+<div class="card"><h3>Dr. Ankush Shukla</h3><p>MD (Pediatrics)</p></div>
+<div class="card"><h3>Dr. B.R. Verma</h3><p>General & Laparoscopic Surgeon</p></div>
+<div class="card"><h3>Dr. Nikhil Mishra</h3><p>General & Laparoscopic Surgeon</p></div>
+<div class="card"><h3>Dr. Parveshika Mishra</h3><p>MS OBS & Gynae</p></div>
+<div class="card"><h3>Dr. Kumar gyanm</h3><p>MD (Anesthesia)</p></div>
+<div class="card"><h3>Dr. Sachin Roy</h3><p>Pediatrician</p></div>
+</div>
+</div>
+
+<!-- CONTACT -->
+<div class="section" id="contact">
+<h2>Contact Us</h2>
+
+<p>📍 <b>Janki Hospital, 14, Kosi Parikrama Marg, Deen Dayal Nagar, Ayodhya</b></p>
+
+<p>📞 <b>+91 9838809660</b></p>
+<p>📞 <b>+91 7080808027</b></p>
+
+<p>📧 Email: Janki-Hospital.in</p>
+
+<button class="btn" onclick="window.location.href='tel:9838809660'">Call Now</button>
+</div>
+
+<footer>
+© 2025 Janki Hospital • All Rights Reserved
+</footer>
+
+</body>
+</html>
+
